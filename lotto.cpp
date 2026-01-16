@@ -1,5 +1,5 @@
 //****************************************************************************
-// Progrmammer: Jack Carter
+// Progrmammer: myceliu
 // Program: 2
 // Date: August 20th 2023
 // Purpose: This program allows a user to play the pick 3 lottery game
@@ -150,4 +150,5 @@ int main()
     ReportResults(winningNums, pick1, pick2, pick3); // call ReportResults
     
     return 0;
+
 }
